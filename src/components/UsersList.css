@@ -1,0 +1,85 @@
+.users-section {
+  margin-top: 30px;
+}
+
+/* HEADER */
+.users-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.users-header h2 {
+  color: #0B3C5D;
+}
+
+.see-all-btn {
+  background: none;
+  border: none;
+  color: #007BFF;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* SCROLL */
+.scroll-container {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+
+/* CARD */
+.user-card {
+  min-width: 260px;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  flex-shrink: 0;
+  transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+.user-card:hover {
+  transform: translateY(-5px);
+}
+
+/* STATUS COLORS */
+.user-card.active {
+  border-left: 6px solid #28a745;
+}
+
+.user-card.sos {
+  border-left: 6px solid #ff4c4c;
+}
+
+.user-card.delayed {
+  border-left: 6px solid orange;
+}
+
+/* STATUS BADGE */
+.status-badge {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin: 10px 0;
+  font-weight: bold;
+}
+
+.status-badge.active {
+  background: #d4edda;
+  color: #155724;
+}
+
+.status-badge.sos {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.status-badge.delayed {
+  background: #fff3cd;
+  color: #856404;
+}

@@ -1,0 +1,44 @@
+.map-container {
+  padding: 20px;
+}
+
+.map-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.map-header button {
+  background: none;
+  border: none;
+  color: #00d4ff;
+  cursor: pointer;
+}
+
+/* CARD */
+.map-card {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  color: black;
+  margin-bottom: 20px;
+}
+
+/* STATUS COLORS */
+.map-card.Active {
+  border-left: 6px solid green;
+}
+
+.map-card.SOS {
+  border-left: 6px solid red;
+}
+
+.map-card.Delayed {
+  border-left: 6px solid orange;
+}
+
+/* MAP */
+.map-box {
+  border-radius: 12px;
+  overflow: hidden;
+}

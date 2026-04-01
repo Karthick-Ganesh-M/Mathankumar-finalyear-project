@@ -1,0 +1,48 @@
+.all-users {
+  padding: 20px;
+}
+
+/* HEADER */
+.all-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  color: #00d4ff;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* CARD */
+.grid-card {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  color: black;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.15);
+}
+
+/* STATUS COLORS */
+.grid-card.Active {
+  border-left: 6px solid green;
+}
+
+.grid-card.SOS {
+  border-left: 6px solid red;
+}
+
+.grid-card.Delayed {
+  border-left: 6px solid orange;
+}
