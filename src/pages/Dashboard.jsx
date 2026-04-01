@@ -11,7 +11,6 @@ import HistoryTable from "../components/HistoryTable";
 import "./Dashboard.css";
 
 const Dashboard = () => {
-  const [selectedUser, setSelectedUser] = useState(null);
 
   const [activeUsers, setActiveUsers] = useState(0);
   const [sosCount, setSosCount] = useState(0);
