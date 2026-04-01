@@ -7,28 +7,23 @@ import StatsChart from "../components/StatsChart";
 import AlertsPanel from "../components/AlertsPanel";
 import HistoryTable from "../components/HistoryTable";
 
-
 import "./Dashboard.css";
 
 const Dashboard = () => {
+  // ❌ Removed unused selectedUser state
 
   const [activeUsers, setActiveUsers] = useState(0);
   const [sosCount, setSosCount] = useState(0);
   const [regions, setRegions] = useState(0);
-
   const [uptime, setUptime] = useState(98.5);
 
   useEffect(() => {
     const unsubscribe = onSnapshot(collection(db, "journeys"), (snapshot) => {
       const data = snapshot.docs.map((doc) => doc.data());
 
-      // ✅ Active Users (latest unique users)
       const active = data.filter((d) => d.status === "Active").length;
-
-      // ✅ SOS Alerts
       const sos = data.filter((d) => d.status === "SOS").length;
 
-      // ✅ Regions (based on startLocation)
       const uniqueRegions = new Set();
       data.forEach((d) => {
         if (d.startLocation) {
@@ -90,11 +85,9 @@ const Dashboard = () => {
       </div>
 
       {/* LIVE USERS */}
-      <UsersList onUserClick={setSelectedUser} />
+      <UsersList />
 
-  
-
-      {/* 🔥 CHART + ALERTS SIDE BY SIDE */}
+      {/* CHART + ALERTS */}
       <div className="dashboard-bottom">
 
         <div className="left-panel">
